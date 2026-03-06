@@ -1,0 +1,159 @@
+
+
+
+
+
+header {
+   text-align: center;
+   font-size: 200%;
+   
+}
+  
+body{
+    background-color: rgb(204, 28, 4);
+   
+
+
+}
+
+.letrachiquita {
+    color:white ;
+    font-weight: lighter;
+    font-family: 'Courier New', Courier, monospace
+     
+
+}
+.letragrande {
+    color: aliceblue;
+ font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+ font-size: 150%;
+}
+
+.container1{
+   
+    width: 304px ;
+    height: 404px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 3%;
+    
+    
+}
+.container2{
+    
+    width: 304px ;
+    height: 450px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 3%;
+    
+    
+}
+.container3{
+   
+    width: 304px ;
+    height: 404px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 3%;
+    
+    
+}
+
+
+.tarjetas{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+   
+
+}
+.maspopular{
+background:#f3e5d8;
+color:rgb(204, 28, 4);
+text-align: center;
+margin-bottom:10px;
+font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+padding:10px 
+
+}
+.container2 img{
+    width: 60px;
+    height: 60px;
+    align-items: center;
+    
+}
+.container2 h2{
+   color: #e7b203;
+
+}
+.container2 h3{
+    color:rgb(204, 28, 4) ;
+    font-size:200%;
+}
+.container2 p{
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   color: #292828;
+}
+
+.container2{
+    text-align: center;
+}
+.btn{
+    color: rgb(255, 255, 255);
+    background-color:rgb(204, 28, 4) ;
+    text-decoration: none;
+    padding:12px 35px;
+    border-radius:3px;
+    font-weight:bold;
+    margin-top:20px;
+
+}
+.container1 img{
+    width: 60px;
+    height: 60px;
+    align-items: center;
+    
+}
+.container1{
+    text-align: center;
+    
+}
+.container1 p{
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   color: #292828;
+}
+.container1 h3{
+    color:rgb(204, 28, 4) ;
+    font-size:200%;
+}
+.container1 h2{
+   color: #e7b203;
+
+}
+.container1 a{
+    color:rgb(204, 28, 4) ;
+}
+.container3 a{
+    color:rgb(204, 28, 4) ;
+}
+.container3 img{
+    width: 60px;
+    height: 60px;
+    align-items: center;
+    
+}
+.container3{
+    text-align: center;
+}
+.container3 h2{
+   color: #e7b203;
+
+}
+.container3 p{
+   font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   color: #292828;
+}
+.container3 h3{
+    color:rgb(204, 28, 4) ;
+    font-size:200%;
+}
